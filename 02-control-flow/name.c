@@ -13,7 +13,7 @@ int main()
 
     if (strlen(name) == 0)
     {
-        printf("You did not enter your name!");
+        printf("Please enter your name!");
     }
     else
     {
