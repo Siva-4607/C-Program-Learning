@@ -1,6 +1,6 @@
 # C Programming: Learning Journey
 
-My path from C basics to advanced, tracked folder by folder.
+Path from C basics to advanced, tracked folder by folder.
 
 ## Progress
 
