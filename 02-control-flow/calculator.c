@@ -46,13 +46,21 @@ int main()
             printf("The multiplication of the two numbers is %.2f", result);
             break;
         case '/':
-            result = a / b;
-            printf("The division of the two numbers is: %.2f", result);
-            break;
+            if (b == 0)
+            {
+                printf("You cannot divide by zero!");
+                break;
+            }
+            else 
+            {
+                result = a / b;
+                printf("The division of the two numbers is: %.2f", result);
+                break;
+            }
         default:
             printf("Enter a valid operator (+, -, *, /)!");
     }
 
-    return 0;
+    return 0;            
 
 }
