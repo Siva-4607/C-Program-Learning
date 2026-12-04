@@ -1,5 +1,6 @@
 /*
 Write a program to give the day of the week based on the user's input
+in the for of number
 */
 
 #include <stdio.h>
