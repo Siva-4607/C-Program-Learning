@@ -5,7 +5,7 @@ Use return property in functions using a simple squaring function
 #include <stdio.h>
 
 /*
-// If you are returing a value or a variable through a function, 
+If you are returing a value or a variable through a function, 
 we must list the datatype of what you are returning
 */
 
