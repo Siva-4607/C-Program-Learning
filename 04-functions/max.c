@@ -2,18 +2,23 @@
 Create a function to return the maximum of two integers. The function should take two integer parameters and return the larger of the two. 
 If both integers are equal, it should return that value.
 */
-int max(int a, int b) {
-    if (a > b) {
-        return a;
-    } else {
-        return b;
+
+#include <stdio.h>
+
+int getMax(int x, int y)
+{
+    if (x >= y)
+    {
+        return x;
+    }
+    else
+    {
+        return y;
     }
 }
 
-int main() {
-    int num1 = 10;
-    int num2 = 20;
-    int result = max(num1, num2);
-    printf("The maximum of %d and %d is %d\n", num1, num2, result);
-    return 0;
+int main()
+{
+    int max = getMax(2,3);
+    printf("%d", max);
 }
