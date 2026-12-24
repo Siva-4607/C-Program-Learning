@@ -22,3 +22,5 @@ int main()
     int max = getMax(2,3);
     printf("%d", max);
 }
+
+// return = returns a  value back to where you call a function
