@@ -1,0 +1,3 @@
+/*
+Create a sample of the game that asks the user 
+*/
