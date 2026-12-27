@@ -21,4 +21,5 @@ int main()
             isRunnig = false;
         }
     }
+    printf("GAME OVER");
 }
