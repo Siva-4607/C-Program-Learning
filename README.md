@@ -1,6 +1,5 @@
 # C Programming: Learning Journey
 
-Path from C basics to advanced, tracked folder by folder.
 
 ## Progress
 
